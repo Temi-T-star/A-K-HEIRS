@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beige Design — Responsive Template</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="nav-wrap">
+    <nav>
+      <div class="brand">
+        <div class="logo">BD</div>
+        <div>
+          <h1 style="font-size:14px;margin:0">Beige Design</h1>
+          <div style="font-size:12px;color:rgba(0,0,0,0.45);margin-top:2px">craft & subtlety</div>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#intro">Intro</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="menu-btn" aria-label="Open menu">
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </button>
+    </nav>
+  </div>
+
+  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#intro">Intro</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div class="kicker">WELCOME</div>
+      <h2>
+        <span class="changing">to my design — <span class="word">simple</span><span class="word">elegant</span><span class="word">timeless</span></span>
+      </h2>
+      <p>crafted with soft tones, subtle textures and a focus on clarity. This small demo shows a transparent nav, animated hamburger and a responsive gallery for eight images.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="container" id="intro">
+      <div class="intro">
+        <div class="card">
+          <h3>Introduction</h3>
+          <p class="muted">This template is made to be easily editable — replace images, tweak the palette, or expand the navigation. The layout is mobile-first and uses CSS grid and flexbox for responsiveness.</p>
+
+          <ul style="margin-top:12px">
+            <li>Transparent dropdown nav with animated hamburger.</li>
+            <li>Full-screen beige landing page with cycling words.</li>
+            <li>Responsive 8-image gallery with hover scale effect.</li>
+          </ul>
+
+          <p style="margin-top:10px"><a class="btn" href="#gallery" style="background:var(--accent);color:white">See gallery</a></p>
+        </div>
+
+        <div style="border-radius:12px;overflow:hidden">
+          <img src="image/Pg 1.png" alt="Decorative" style="width:100%;height:100%;object-fit:cover;display:block;min-height:240px;border-radius:12px;" />
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery" aria-label="Gallery">
+      <div class="container">
+        <h3 style="margin-bottom:10px">Gallery</h3>
+        <!-- <p class="muted" style="margin-bottom:14px">Eight curated images — responsive grid that collapses on smaller screens.</p> -->
+        <div class="grid" role="list">
+          <img role="listitem" src="image/Cover 1.png" alt="Gallery image 1">
+          <img role="listitem" src="image/collage.png" alt="Gallery image 2">
+          <img role="listitem" src="image/Pg 6.png" alt="Gallery image 3">
+          <img role="listitem" src="image/Cover 2.png" alt="Gallery image 4">
+          <img role="listitem" src="image/Pg 3 & 4.png" alt="Gallery image 5">
+          <img role="listitem" src="image/Pg 1.png" alt="Gallery image 6">
+          <img role="listitem" src="image/Pg 2.png" alt="Gallery image 7">
+          <img role="listitem" src="image/Pg 9.png" alt="Gallery image 8">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <div class="about">
+        <div class="card">
+          <h3>About Us</h3>
+          <p class="muted">Beige Design Studio creates subtle, elegant digital experiences with a storytelling-first approach. We focus on visual hierarchy, accessibility and simple interactions that feel good to use.</p>
+
+          <h4 style="margin-top:18px">What we do</h4>
+          <ul>
+            <li>User interface design</li>
+            <li>Brand & identity</li>
+            <li>Design systems and rapid prototyping</li>
+          </ul>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="card">
+            <strong>Contact</strong>
+            <p class="muted" style="margin:6px 0 0">hello@beigedesign.example</p>
+          </div>
+
+          <div class="card">
+            <strong>Studio</strong>
+            <p class="muted" style="margin:6px 0 0">Remote-first • Based in anywhere</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <div>
+        <strong>Beige Design</strong>
+        <div class="muted">© <span id="year"></span> All rights reserved.</div>
+      </div>
+      <div class="muted">Made with care — soft tones & focused interactions</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
